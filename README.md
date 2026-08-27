@@ -1,1 +1,2 @@
-Urban Calc
+Urban Calc - Um sistema para gerenciar seus gastos como uma planilha financeira mas com mais implementos como calendário, metas, rotinas, anotações, etc... 
+- Veja de Forma Ampla Todos seu Histórico Financeiro em um lugar Só -
